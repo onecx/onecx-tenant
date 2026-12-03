@@ -7,9 +7,9 @@ dependencies:
   version: 1.12.0-rc.5
 - name: onecx-tenant-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 1.11.0-rc.5
+  version: 1.11.0-rc.8
 - name: onecx-tenant-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.9.0-rc.4
-digest: sha256:f5e3e5f3343ffa8dfc4df8f578a6311ab1fb50e637ba07ab50bdd6ef85050ab6
-generated: "2026-11-30T17:28:23.878806523Z"
+digest: sha256:b833c35f68e031ba387daf0a7e5fdccfe95a51f8eb995683204b764316214d5f
+generated: "2026-12-03T11:18:34.168254134Z"

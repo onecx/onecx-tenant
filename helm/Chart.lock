@@ -10,6 +10,6 @@ dependencies:
   version: 1.11.0-rc.12
 - name: onecx-tenant-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.9.0-rc.5
-digest: sha256:abb163518fd793460b5c1f6159cb47cff997861e8c2856d091ec29207386ae96
-generated: "2026-12-11T15:39:04.349960086Z"
+  version: 1.9.0-rc.6
+digest: sha256:2b90ddfdaf1671c88517d4ef386f4f622c8777f2b57da279a1480227eed7ea16
+generated: "2026-12-15T06:21:11.696387186Z"
